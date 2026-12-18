@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.qbitcore.barchive",
+      "sha256_cert_fingerprints": [
+        "73:6D:60:A8:AD:60:2C:20:EC:7A:FE:EB:FB:DE:87:66:2D:2C:5A:DC:A6:AD:09:53:AE:FF:5B:C0:A8:65:E7:2E",
+        "EA:8C:C4:57:27:60:70:0F:45:96:BF:67:A3:42:68:8A:0E:76:2F:80:57:D6:EE:6F:8D:5D:93:3E:47:2B:AD:4D"
+      ]
+    }
+  }
+]
