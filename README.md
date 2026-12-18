@@ -1,75 +1,41 @@
-# Nuxt Minimal Starter
+# barchive-site
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+The website for the Barchive app, served at **https://barchiveapp.com**.
 
-## Setup
+- **Marketing**: home page, features, beta sign-up (`app/pages/index.vue`).
+- **Legal and help pages linked from the app and the store listings**:
+  `/eula`, `/privacy-policy`, `/support`, `/delete-user-data`.
+  The EULA and privacy policy are Markdown in `content/legal/` (Nuxt Content).
+- **Deep links**: `/add-friend/{uid}` and `/refer/{code}` open the app through
+  `public/.well-known/apple-app-site-association` and `assetlinks.json`; the
+  pages are the fallback for people without the app.
+- **Admin portal (planned)**: reserved under `/admin/**`. Those routes are
+  client-only (`ssr: false`) and fall back to `200.html` on Firebase Hosting.
 
-Make sure to install dependencies:
+Built with Nuxt 4, Nuxt UI, and Nuxt Content, generated as a static site and
+hosted on Firebase Hosting (project `the-proof-2024`, site `barchive-site`).
+
+## Develop
 
 ```bash
-# npm
-npm install
-
-# pnpm
 pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
+pnpm dev          # http://localhost:3000
+pnpm generate     # static build in .output/public
 ```
 
-## Development Server
+## Config
 
-Start the development server on `http://localhost:3000`:
+- `app/utils/site.ts`: canonical origin, legacy hosts, contact emails, and
+  store links. Set `storeLinks.appStore` / `storeLinks.googlePlay` when the
+  listings go live; the pages switch from "coming soon" to store badges.
+- `app/utils/firebase.ts`: Firebase web config used for analytics and the
+  beta sign-up list.
 
-```bash
-# npm
-npm run dev
+## Deploy
 
-# pnpm
-pnpm dev
+GitHub Actions deploy a preview channel on every PR and the live site on merge
+to `main`. They need the `FIREBASE_SERVICE_ACCOUNT_BARCHIVE` repository secret
+(a service account for `the-proof-2024` with the Firebase Hosting Admin role).
 
-# yarn
-yarn dev
-
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+`barchive.qbitcore.com` is also connected to this site so old links keep
+working; visitors there are sent to the same page on barchiveapp.com.

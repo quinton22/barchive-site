@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "2SGF2ASNKA.com.qbitcore.barchive",
+        "paths": [
+          "/add-friend/*",
+          "/refer/*"
+        ]
+      }
+    ]
+  }
+}
