@@ -1,0 +1,22 @@
+diff --git a/dist/index.mjs b/dist/index.mjs
+index 595dc296c948292a506e5219fc9487c5998628b855549c96461b47da707aa82f..3b083dcef35af44be754e3112d49a1ea9e829e38d415107159206912afc572db 100644
+--- a/dist/index.mjs
++++ b/dist/index.mjs
+@@ -2175,7 +2175,7 @@ async function buildClient(nuxt, ctx) {
+ 	const clientConfig = vite.mergeConfig(ctx.config, vite.mergeConfig({
+ 		configFile: false,
+ 		base: nuxt.options.dev ? joinURL(nuxt.options.app.baseURL.replace(/^\.\//, "/") || "/", nuxt.options.app.buildAssetsDir) : "./",
+-		css: { devSourcemap: !!nuxt.options.sourcemap.client },
++		dev: { sourcemap: { css: !!nuxt.options.sourcemap.client } },
+ 		cacheDir: resolve(nuxt.options.rootDir, ctx.config.cacheDir ?? "node_modules/.cache/vite", "client"),
+ 		plugins: [
+ 			DevStyleSSRPlugin({
+@@ -2474,7 +2474,7 @@ async function buildServer(nuxt, ctx) {
+ 	const serverConfig = vite.mergeConfig(ctx.config, vite.mergeConfig({
+ 		configFile: false,
+ 		base: nuxt.options.dev ? joinURL(nuxt.options.app.baseURL.replace(/^\.\//, "/") || "/", nuxt.options.app.buildAssetsDir) : void 0,
+-		css: { devSourcemap: !!nuxt.options.sourcemap.server },
++		dev: { sourcemap: { css: !!nuxt.options.sourcemap.server } },
+ 		plugins: [
+ 			SourcemapPreserverPlugin(nuxt),
+ 			TemplateHMRPlugin(nuxt),

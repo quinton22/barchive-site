@@ -3,6 +3,9 @@ allowBuilds:
   esbuild: true
   protobufjs: true
   vue-demi: true
+# Nuxt 4.7.1 still sets Vite's deprecated css.devSourcemap. Drop on upgrade.
+patchedDependencies:
+  '@nuxt/vite-builder@4.7.1': patches/@nuxt__vite-builder@4.7.1.patch
 # The Firebase CLI's framework detection loads these from the project root.
 publicHoistPattern:
   - '@nuxt/kit'
