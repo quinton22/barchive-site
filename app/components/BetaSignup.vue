@@ -26,7 +26,7 @@ const validate = (s: Partial<SignupState>): FormError[] => {
   return errors
 }
 
-// Writes to the same `barchiveSignup` collection the old qbitcore page used:
+// Writes to `barchiveSignup` in the Barchive app's project:
 // one document per anonymous user, so each browser can submit once.
 const onSubmit = async (event: FormSubmitEvent<SignupState>) => {
   submitting.value = true
@@ -35,7 +35,7 @@ const onSubmit = async (event: FormSubmitEvent<SignupState>) => {
       import('firebase/auth'),
       import('firebase/firestore/lite'),
     ])
-    const app = getQbitcoreApp()
+    const app = getBarchiveApp()
     const cred = await signInAnonymously(getAuth(app))
     await setDoc(doc(getFirestore(app), 'barchiveSignup', cred.user.uid), {
       firstName: event.data.firstName.trim(),

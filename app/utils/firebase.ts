@@ -1,18 +1,16 @@
 import { getApps, initializeApp, type FirebaseApp } from 'firebase/app'
 
-// Web app config for the qBit Core Firebase project. The beta sign-up list
-// (`barchiveSignup`) and site analytics have lived there since before this
-// site moved out of the qbitcore repo. The admin portal will talk to the
-// Barchive app's project (the-proof-2024) through a separate app instance.
-const qbitcoreConfig = {
-  apiKey: 'AIzaSyDgrpzy1F2EHSOic2Kr8g58zLSaha8FQLw',
-  authDomain: 'qbit-core.firebaseapp.com',
-  projectId: 'qbit-core',
-  storageBucket: 'qbit-core.appspot.com',
-  messagingSenderId: '403059901450',
-  appId: '1:403059901450:web:5822f82bc1953d6a684bf3',
-  measurementId: 'G-91R1022J55',
+// Web app config for the Barchive app's project (the-proof-2024), used for site
+// analytics and the beta sign-up list (`barchiveSignup`). The admin portal will
+// use it too.
+const barchiveConfig = {
+  apiKey: 'AIzaSyD5IIg3j16aXE_9nYnI0qO5SQbgp6j2QJM',
+  authDomain: 'the-proof-2024.firebaseapp.com',
+  projectId: 'the-proof-2024',
+  storageBucket: 'the-proof-2024.appspot.com',
+  messagingSenderId: '110241381320',
+  appId: '1:110241381320:web:727a4f2b517869e8845efd',
+  measurementId: 'G-L0MN03PYQP',
 }
 
-export const getQbitcoreApp = (): FirebaseApp =>
-  getApps().find(app => app.name === '[DEFAULT]') ?? initializeApp(qbitcoreConfig)
+export const getBarchiveApp = (): FirebaseApp => getApps()[0] ?? initializeApp(barchiveConfig)
