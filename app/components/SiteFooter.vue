@@ -14,7 +14,7 @@ const year = new Date().getFullYear()
   <UFooter>
     <template #left>
       <p class="text-sm text-muted">
-        &copy; {{ year }} qBit Core, LLC. Please drink responsibly. 21+ only.
+        &copy; {{ year }} qBit Core, LLC. Please drink responsibly. For adults of legal drinking age (21+ in the US).
       </p>
     </template>
 

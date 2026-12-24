@@ -7,7 +7,7 @@ description: End User License Agreement and Terms of Use for the Barchive app.
 
 Effective date: December 16, 2026
 
-Last updated: December 16, 2026
+Last updated: December 24, 2026
 
 This End User License Agreement and Terms of Use (this "EULA") is a legal agreement between you (the "User" or "you") and Qbit Core, LLC (the "Company", "we", "us", or "our"). By installing, creating an account in, or using the Barchive application (the "App"), you agree to be bound by the terms of this EULA. If you do not agree to the terms of this EULA, do not install or use the App.
 
@@ -19,7 +19,9 @@ Barchive lets users share content with each other, such as usernames, collection
 
 ## Eligibility
 
-The App is about alcoholic beverages and is intended only for adults. You must be at least 21 years old, or the legal drinking age where you live if that is higher, to use the App. By using the App, you confirm that you meet this requirement. If you do not, you may not use the App.
+The App is about alcoholic beverages and is intended only for adults. You must be of legal drinking age where you live to use the App. In the United States, that is 21. By using the App, you confirm that you meet this requirement. If you do not, you may not use the App.
+
+The App checks your age before you can use it, through Apple or Google Play or by asking for your date of birth, as described in our [Privacy Policy](/privacy-policy). The age it asks for is based on the region your device is set to, and may be higher than the legal age where you live. You agree to give accurate information and not to get around the age check. Passing the check does not change your responsibility to follow the law where you live.
 
 ## Responsible Use
 
