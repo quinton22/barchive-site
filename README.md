@@ -34,7 +34,7 @@ pnpm generate     # static build in .output/public
 ## Deploy
 
 GitHub Actions deploy a preview channel on every PR and the live site on merge
-to `main`. They need the `FIREBASE_SERVICE_ACCOUNT_BARCHIVE` repository secret
+to `main`. They need the `FIREBASE_SERVICE_ACCOUNT_THE_PROOF_2024` repository secret
 (a service account for `the-proof-2024` with the Firebase Hosting Admin role).
 
 `barchive.qbitcore.com` is also connected to this site so old links keep

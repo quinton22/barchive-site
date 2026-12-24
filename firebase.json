@@ -2,23 +2,47 @@
   "hosting": {
     "site": "barchive-site",
     "public": ".output/public",
-    "ignore": ["firebase.json", "**/.*", "!**/.well-known/**", "**/node_modules/**"],
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "!**/.well-known/**",
+      "**/node_modules/**"
+    ],
     "cleanUrls": true,
     "trailingSlash": false,
     "headers": [
       {
         "source": "/.well-known/apple-app-site-association",
-        "headers": [{ "key": "Content-Type", "value": "application/json" }]
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
       },
       {
         "source": "/_nuxt/**",
-        "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
       }
     ],
     "rewrites": [
-      { "source": "/add-friend/**", "destination": "/200.html" },
-      { "source": "/refer/**", "destination": "/200.html" },
-      { "source": "/admin/**", "destination": "/200.html" }
+      {
+        "source": "/add-friend/**",
+        "destination": "/200.html"
+      },
+      {
+        "source": "/refer/**",
+        "destination": "/200.html"
+      },
+      {
+        "source": "/admin/**",
+        "destination": "/200.html"
+      }
     ]
   }
 }
