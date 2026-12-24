@@ -5,9 +5,9 @@ description: How the Barchive app collects, uses, and protects your data.
 
 # Barchive Privacy Policy
 
-Effective date: December 16, 2026
+Effective date: December 24, 2026
 
-Last updated: December 16, 2026
+Last updated: December 24, 2026
 
 ## Terms
 
@@ -61,7 +61,9 @@ This Privacy Policy describes how your Personal Data is collected, used, shared,
 - To communicate with you about your account, such as verification emails and responses to your questions.
 - To comply with the law and protect our rights and the safety of our users.
 
-We do not sell your Personal Data, and we do not use it for third-party advertising. The App does not show ads.
+We do not sell your Personal Data, and we do not use it for third-party advertising.
+
+The App may show drinks that a brand or other business has paid us to feature. They are labeled "Sponsored". Everyone sees the same sponsored drinks: we do not use your Personal Data to choose them, and we do not share your Personal Data with the businesses that pay for them. The App does not show any other ads.
 
 ## What Other Users Can See
 
