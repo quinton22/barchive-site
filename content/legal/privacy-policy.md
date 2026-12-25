@@ -7,7 +7,7 @@ description: How the Barchive app collects, uses, and protects your data.
 
 Effective date: December 16, 2026
 
-Last updated: December 16, 2026
+Last updated: December 24, 2026
 
 ## Terms
 
@@ -49,11 +49,14 @@ This Privacy Policy describes how your Personal Data is collected, used, shared,
 
 **Camera and Photos.** With your permission, the App uses your camera to scan drink barcodes and take photos of drinks and collections, and your photo library to choose images. Barcode scanning happens on your device. Photos are uploaded only when you submit a bottle photo to the shared drink catalog. The App does not use your microphone.
 
-**Information Stored on Your Device.** The App keeps some data on your device, such as cached drink data, preferences, drafts, and collection cover photos. This data is removed when you uninstall the App.
+**Age Check.** Before you can use the App, we check that you are of legal drinking age for the region your device is set to. The App asks Apple (Declared Age Range) or Google Play (Age Signals) for your age range. Depending on where you live, Apple or Google may first ask whether you want to share it. If they do not give an answer we can use, the App asks for your date of birth instead. Your age range and date of birth are used on your device for this check only. We do not save them, send them to our servers, or use them for analytics or advertising. The App saves only the minimum age you were confirmed to meet (for example, 21), or the time of a check that you did not pass. It saves this on your device, not on our servers.
+
+**Information Stored on Your Device.** The App keeps some data on your device, such as cached drink data, preferences, drafts, the result of your age check, and collection cover photos. This data is removed when you uninstall the App. If you back up your device with Apple or Google, your backup may include some of it.
 
 ## How We Use Your Personal Data
 
 - To provide the App: create and manage your account, sync your collections and ratings, and let you find and connect with friends.
+- To check that you are of legal drinking age before you use the App.
 - To keep the community safe: review reports, enforce our EULA and Community Rules, remove objectionable content, and suspend or ban abusive users.
 - To build the shared drink catalog: review and approve drink information and bottle photos that users submit.
 - To process purchases, verify subscriptions, and run the referral and token programs, including preventing fraud and abuse.
@@ -77,7 +80,7 @@ We use the following service providers to run the App. They process your Persona
 - Google Firebase (Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, Remote Config, Analytics, and Crashlytics), operated by Google LLC, for accounts, data storage, server functions, analytics, and crash reporting: [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
 - Google Workspace (Google Sheets), where our team reviews feedback that users submit in the App.
 - Sign in with Apple and Google Sign-In, if you choose to sign in that way: [https://www.apple.com/legal/privacy/](https://www.apple.com/legal/privacy/) and [https://policies.google.com/privacy](https://policies.google.com/privacy)
-- The Apple App Store and Google Play, which process in-app purchases and subscriptions.
+- The Apple App Store and Google Play, which process in-app purchases and subscriptions, and which can share your age range with the App for the age check.
 
 We may also share your Personal Data to comply with applicable laws and regulations, to respond to a subpoena, search warrant or other lawful request for information we receive, to protect the safety of our users, or to otherwise protect our rights. If the Company is involved in a merger, acquisition, or sale of assets, your Personal Data may be transferred as part of that transaction.
 
@@ -113,7 +116,7 @@ Email sign-ups that are never verified are deleted automatically after a short p
 
 ## Children
 
-The App is intended only for adults of legal drinking age (21 or older in the United States). We do not knowingly collect Personal Data from anyone under that age. If you believe someone under the legal drinking age has created an account, please contact us and we will delete it.
+The App is intended only for adults of legal drinking age (21 or older in the United States), and it checks your age before you can use it. We do not knowingly collect Personal Data from anyone under that age. If you believe someone under the legal drinking age has created an account, please contact us and we will delete it.
 
 ## Security
 
