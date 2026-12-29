@@ -18,6 +18,10 @@ const year = new Date().getFullYear()
       </p>
     </template>
 
-    <UNavigationMenu :items="links" variant="link" />
+    <UNavigationMenu
+      :items="links"
+      variant="link"
+      :ui="{ list: 'flex-wrap justify-center' }"
+    />
   </UFooter>
 </template>
