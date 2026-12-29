@@ -14,7 +14,7 @@ useSeoMeta({ title: page.value.title, description: page.value.description })
 
 <template>
   <UContainer v-if="page" class="py-12">
-    <div class="max-w-3xl">
+    <div class="max-w-3xl wrap-break-word">
       <ContentRenderer :value="page" />
     </div>
   </UContainer>
