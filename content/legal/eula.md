@@ -7,7 +7,7 @@ description: End User License Agreement and Terms of Use for the Barchive app.
 
 Effective date: December 16, 2026
 
-Last updated: December 24, 2026
+Last updated: January 1, 2027
 
 This End User License Agreement and Terms of Use (this "EULA") is a legal agreement between you (the "User" or "you") and Qbit Core, LLC (the "Company", "we", "us", or "our"). By installing, creating an account in, or using the Barchive application (the "App"), you agree to be bound by the terms of this EULA. If you do not agree to the terms of this EULA, do not install or use the App.
 
@@ -41,7 +41,18 @@ You can delete your account at any time from within the App, in Settings. Deleti
 
 "User Content" means anything you create, upload, or submit through the App, including your username, collections and their names, tags, and descriptions, ratings, rankings, notes, bottle details, reports, feedback, survey answers, and drink information or photos you submit for the shared drink catalog.
 
-You keep ownership of your User Content. You grant the Company a worldwide, non-exclusive, royalty-free license to host, store, copy, display, and process your User Content as needed to operate, provide, and improve the App, including showing content you choose to share to the friends you connect with. For drink information and bottle photos you submit to the shared drink catalog, you also grant the Company a perpetual, irrevocable, worldwide, royalty-free license to use, modify, publish, and display that submission as part of the catalog, which remains available to other users after your account is deleted.
+**You own your User Content.** We do not claim ownership of anything you create, upload, or submit.
+
+**License you give us.** So that we can run the App, you grant the Company a worldwide, non-exclusive, royalty-free, transferable, and sublicensable license to host, store, use, copy, modify, translate, distribute, publicly display, and create derivative works of your User Content. We may use this license only to operate, provide, and improve the App, and only in line with your privacy settings in the App and our [Privacy Policy](/privacy-policy). For example, it lets us show a collection you have not marked private to your friends, resize a photo, and have our hosting providers store your content. It does not let us show content you marked private to other users.
+
+**When the license ends.** You can end this license at any time by deleting the User Content or your account. It then ends for what you deleted, except for:
+
+- submissions to the shared drink catalog, as described below;
+- records our [Privacy Policy](/privacy-policy) says we keep after you delete your account, such as reports, moderation records, and feedback already copied for review;
+- averages and other statistics that do not identify you; and
+- backup copies, for the limited time before they are deleted.
+
+**Shared drink catalog.** For drink information and bottle photos you submit to the shared drink catalog, you also grant the Company a perpetual, irrevocable, worldwide, non-exclusive, royalty-free, transferable, and sublicensable license to use, copy, modify, translate, publish, distribute, display, and create derivative works of that submission as part of the catalog, which remains available to other users after your account is deleted.
 
 You are solely responsible for your User Content. You confirm that you own or have the right to share it, including any photos, and that it does not break this EULA or any law.
 
