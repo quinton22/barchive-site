@@ -26,8 +26,8 @@ pnpm generate     # static build in .output/public
 ## Config
 
 - `app/utils/site.ts`: canonical origin, legacy hosts, contact emails, and
-  store links. Set `storeLinks.appStore` / `storeLinks.googlePlay` when the
-  listings go live; the pages switch from "coming soon" to store badges.
+  store links. The App Store link is set. Set `storeLinks.googlePlay` when that
+  listing goes live; its badge appears and the Android beta sign-up goes away.
 - `app/utils/firebase.ts`: Firebase web config used for analytics and the
   beta sign-up list.
 

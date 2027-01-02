@@ -68,8 +68,8 @@ const features = [
         <div id="download" class="flex flex-col items-start gap-4 scroll-mt-24">
           <StoreBadges />
           <UButton
-            v-if="!hasPublicListing()"
-            label="Join the beta"
+            v-if="hasAndroidBeta()"
+            label="Join the Android beta"
             to="#beta"
             variant="outline"
             trailing-icon="i-lucide-arrow-down"
@@ -112,10 +112,10 @@ const features = [
     </UPageSection>
 
     <UPageSection
-      v-if="!hasPublicListing()"
+      v-if="hasAndroidBeta()"
       id="beta"
-      title="Interested in early access?"
-      description="Sign up for the closed beta. Just enter your name, email, and phone type to get started."
+      title="On Android? Get early access"
+      description="Barchive for Android is in closed beta. Enter your name and email to sign up."
     >
       <UCard class="mx-auto w-full max-w-xl">
         <BetaSignup />
