@@ -3,8 +3,8 @@ useSeoMeta({ title: 'Support', description: 'Answers to common questions about B
 
 const faqs = [
   {
-    label: 'When will the app be available to download?',
-    content: 'As soon as we can give you a great product! Check back here regularly, or sign up for the closed beta on the home page.',
+    label: 'Where can I download the app?',
+    slot: 'download' as const,
   },
   {
     label: 'How can I delete my data?',
@@ -25,6 +25,21 @@ const faqs = [
   <UContainer class="py-12">
     <UPageHeader title="Support" description="Frequently asked questions about Barchive." />
     <UAccordion :items="faqs" type="multiple" :default-value="['0', '1', '2', '3']" class="mt-8">
+      <template #download-body>
+        <template v-if="storeLinks.appStore">
+          Barchive for iPhone is on the
+          <ULink :to="storeLinks.appStore" class="text-primary underline">App Store</ULink>.
+        </template>
+        <template v-if="storeLinks.googlePlay">
+          Barchive for Android is on
+          <ULink :to="storeLinks.googlePlay" class="text-primary underline">Google Play</ULink>.
+        </template>
+        <template v-else>
+          Barchive for Android is in closed beta.
+          <ULink to="/#beta" class="text-primary underline">Sign up on the home page</ULink>
+          for early access.
+        </template>
+      </template>
       <template #delete-body>
         Deleting your account removes your data. Follow
         <ULink to="/delete-user-data" class="text-primary underline">these instructions</ULink>.

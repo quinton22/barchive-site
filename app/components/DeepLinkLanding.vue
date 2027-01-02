@@ -13,8 +13,13 @@ useSeoMeta({ title: props.title, robots: 'noindex' })
       This link opens directly in the Barchive app if you already have it installed.
     </p>
     <template v-if="hasPublicListing()">
-      <p>Don't have Barchive yet? Download it below.</p>
+      <p>Don't have Barchive yet? Download it, then open this link again.</p>
       <StoreBadges />
+      <p v-if="hasAndroidBeta()" class="text-muted">
+        On Android?
+        <ULink to="/#beta" class="text-primary underline">Join the closed beta</ULink>
+        to get early access.
+      </p>
     </template>
     <template v-else>
       <h2 class="text-xl font-semibold text-primary">

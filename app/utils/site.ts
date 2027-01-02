@@ -18,8 +18,12 @@ export const contactEmails = {
 // Set a URL once the store listing is public. A null URL means the listing is
 // not live yet, and pages show "coming soon" for that store.
 export const storeLinks = {
-  appStore: null as string | null,
+  // No country code, so Apple opens the visitor's own storefront.
+  appStore: 'https://apps.apple.com/app/barchive/id6642643798' as string | null,
   googlePlay: null as string | null,
 }
+
+/** The closed beta is for Android until the Google Play listing is public. */
+export const hasAndroidBeta = () => !storeLinks.googlePlay
 
 export const hasPublicListing = () => !!(storeLinks.appStore || storeLinks.googlePlay)
